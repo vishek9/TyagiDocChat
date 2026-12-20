@@ -1,6 +1,8 @@
 # TyagiDocChat
 
-**Chat with your documents — with citations.** An open-source Retrieval-Augmented
+**Chat with your documents — with citations.**
+
+**Live demo:** https://tyagidocchat.onrender.com/ (free tier — first load may take ~1 minute to wake) An open-source Retrieval-Augmented
 Generation (RAG) demo built by **Vishek Tyagi** with ASP.NET Core (.NET 8).
 
 Upload documents, ask questions in plain language, and get answers grounded in
