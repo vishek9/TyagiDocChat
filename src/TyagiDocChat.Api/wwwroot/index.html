@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TyagiDocChat — Chat with your documents</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo">T</span><div><h1>TyagiDocChat</h1><p>Open-source RAG demo by Vishek Tyagi</p></div></div>
+  <div class="stats" id="stats"></div>
+</header>
+<main>
+  <aside>
+    <section class="card">
+      <h2>📄 Documents</h2>
+      <label class="upload">Upload .txt / .md / .pdf
+        <input type="file" id="file" accept=".txt,.md,.markdown,.csv,.pdf" hidden />
+      </label>
+      <details><summary>Or paste text</summary>
+        <input id="pasteTitle" placeholder="Document title" />
+        <textarea id="pasteBody" rows="5" placeholder="Paste document text here…"></textarea>
+        <button id="pasteBtn">Add document</button>
+      </details>
+      <ul id="docs"></ul>
+    </section>
+  </aside>
+  <section class="card chat">
+    <h2>💬 Ask your documents</h2>
+    <div class="suggestions">
+      <button>How many days of annual leave do employees get?</button>
+      <button>What is the warranty period of the lamp?</button>
+      <button>Why does RAG reduce hallucination?</button>
+    </div>
+    <div id="messages"></div>
+    <form id="askForm">
+      <input id="question" placeholder="Ask a question about your documents…" autocomplete="off" />
+      <button type="submit">Ask</button>
+    </form>
+    <p class="hint" id="provider"></p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
